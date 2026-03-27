@@ -1,0 +1,27 @@
+name = "PipesSolver"
+uuid = "0ec2e366-8031-11f0-2b20-b3a339e19a46"
+version = "0.1.0"
+
+[deps]
+AlgebraOfGraphics = "cbdf2221-f076-402e-a563-3d30da359d67"
+BenchmarkTools = "6e4b80f9-dd63-53aa-95a3-0cdb28fa8baf"
+CairoMakie = "13f3f980-e62b-5c42-98c6-ff1f3baf88f0"
+HTTP = "cd3eb016-35fb-5094-929b-558a96fad6f3"
+JSON3 = "0f8b85d8-7281-11e9-16c2-39a750bddbf1"
+MD5 = "6ac74813-4b46-53a4-afec-0b5dc9d7885c"
+PrettyTables = "08abe8d2-0d0c-5749-adfa-8a2ac140af0d"
+
+[compat]
+AlgebraOfGraphics = "0.12.4"
+BenchmarkTools = "1.6.3"
+CairoMakie = "0.15.9"
+HTTP = "1"
+JSON3 = "1"
+MD5 = "0.2.3"
+PrettyTables = "3.2.3"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]
